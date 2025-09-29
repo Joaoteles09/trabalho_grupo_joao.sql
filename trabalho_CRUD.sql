@@ -2,10 +2,10 @@
 -- Script SQL: Plataforma de Streaming de Músicas
 -- Trabalho em Grupo: Conceitos de Banco de Dados
 -- Aluno: João Vitor Teles Bonardi RA: 194341
-          Gustavo Santos de Aruajo
-          Rafael Roela
-          Otávio Simões Santana
-          Victor Hoffman 
+          -- Gustavo Santos de Aruajo RA: 194578
+          -- Rafael Roela Barbosa RA: 194578
+          -- Otávio Simões Santana
+          -- Victor Hoffman 
 -- =================================================================
 
 -- ===============================================
